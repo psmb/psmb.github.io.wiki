@@ -26,7 +26,7 @@ If you have Windows or Mac machine and don't want to install Linux on it, you ca
   * Ask server admin to include your Github username to allowed list and to reboot the ssh container on server
   * TODO: write how to sync files with Ansible
 
-###Install manually with Composer
+### Install manually with Composer
 
 1. Configure your LAMP stack, setup the database, Redis and so on
 2. Run `git clone https://github.com/psmb/SfiDistr.git` (or other project's url)
