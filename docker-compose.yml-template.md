@@ -1,3 +1,5 @@
+Replace all upper-case placeholders to relevant values (e.g. `GITHUB_REPO_URL_HERE` -> `https://github.com/psmb/SfiDistr`)
+
 ```
 dbdata:
   image: busybox:latest
