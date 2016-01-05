@@ -29,7 +29,7 @@ If you have Windows or Mac machine and don't want to install Linux on it, you ca
 ###Install manually with Composer
 
 1. Configure your LAMP stack, setup the database, Redis and so on
-2. Run `git clone https://github.com/psmb/SfiDistr.git`
+2. Run `git clone https://github.com/psmb/SfiDistr.git` (or other project's url)
 3. Run `composer install` 
 4. Update `Configuraion/Settings.yaml` with relevant configuraion.
 5. See step (7) of previous method.
