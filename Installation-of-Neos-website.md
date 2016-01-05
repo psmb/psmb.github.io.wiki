@@ -12,7 +12,7 @@ If you have Windows or Mac machine and don't want to install Linux on it, you ca
  * Move to bin: `sudo mv ~/docker-compose /usr/local/bin/docker-compose`
  * Make executable: `sudo chmod +x /usr/local/bin/docker-compose`
 3. Create a directory where your project files will be. By convention `/home/username/docker/project-name`
-4. Copy contents of https://github.com/psmb/SfiDistr/blob/master/docker-compose.yml and adjust environment variable `REPOSITORY_URL` to the repository url of the project you are installing (e.g. "https://github.com/psmb/SfiDistr") and `VIRTUAL_HOST` to all host names by which you want your container to be accessible (e.g. "sfi,www.sfi,dev.sfi").
+4. Copy contents of https://github.com/psmb/psmb.github.io/wiki/docker-compose.yml-template and adjust all variables.
 5. For local development:
   * Add local domain name (e.g. `sfi` instead of `sfi.ru`) to `/etc/hosts` and point it to `127.0.0.1`
   * Define custom local port for web container to run on. E.g. `- 88888:80` to run on port 8888. This port needs to be different for every local project.
