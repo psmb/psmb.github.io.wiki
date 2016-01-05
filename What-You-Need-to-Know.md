@@ -1,0 +1,10 @@
+Technology is moving forward at a crazy rate now a day, so there's quite a bit of stuff you need to know before you can get started working on our web projects. But don't despair, if you dedicate some consistent effort to learning new things, you will quickly catch-up!
+
+* Git and Github. All of our workflow is build around Github, so you must have a clear idea how to work with them. Learning Git is not easy, but there are plenty of [great resources on topic](https://help.github.com/articles/good-resources-for-learning-git-and-github/). If that's too much, start [here](https://guides.github.com/activities/hello-world/).
+* Most of our websites are built with Neos, the great Content Management System. If you want to get started with learning Neos, first [acquire a working copy of one of our websites](https://github.com/psmb/psmb.github.io/wiki/Installation-of-Neos-website), and then head for [official Neos docs](https://neos.readthedocs.org/en/stable/). Also don't forget to register at Neos support chat: http://slack.neos.io/
+* You don't have to know Neos to contribute. We have plenty of HTML/CSS work around. However you have to be familiar with principles of writing modern CSS code: read [this](http://seesparkbox.com/foundry/naming_css_stuff_is_really_hard), [this](http://bradfrost.com/blog/post/atomic-web-design/) and [that](https://github.com/suitcss/suit/blob/master/doc/naming-conventions.md). Also try read some parts of [this](http://cssguidelin.es/).
+* We will always have some JavaScript/React/nodejs work around, so if you want to invest in learning that, it's also a very good idea.
+
+However if you don't see yourself writing code and are feeling overwhelmed by this pile of technology, don't despair, we always have plenty of non-code related activity that you can join. Quality assurance (nitpicking broken stuff on our websites), project/product management, visual design, information architecture are just among the few things that we desperately need.
+
+Get in touch so we could talk!
