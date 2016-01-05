@@ -7,6 +7,9 @@ dbdata:
   volumes:
     - /var/lib/mysql
 
+redis:
+  image: redis
+
 db:
   image: million12/mariadb:latest
   expose:
@@ -30,6 +33,7 @@ web:
     - 'WEB_SERVER_PORT_HERE:80'
   links:
     - db:db
+    - redis:redis
   volumes_from:
     - webdata
   environment:
@@ -44,6 +48,7 @@ ssh:
   links:
     - db:db
     - web:web
+    - redis:redis
   volumes_from:
     - webdata
   environment:
