@@ -21,7 +21,7 @@ If you have Windows or Mac machine and don't want to install Linux on it, you ca
 7. Run `sudo docker-compose up -d` from the same directory and wait some minutes before all needed docker images are downloaded and started (about 10 min on a good connection).
 8. To run Flow commands, ssh into the container with `ssh -p1122 www@localhost`
 9. To import website data:
-  * Ask server admin to provide you with website data (Database backup and images)
+  * Ask server admin to provide you with the website data (Database backup and images). You'd need to have Google account for that.
   * Unpack received files to `PATH_TO_docker-compose.yml/Persistent` and run `chmod -R g+rwx . && chown -R :80 .` inside it.
   * Run `mysql -u admin -ppass -h db db < /data/www/shared/Data/Persistent/db.sql` to import the database dump
   * Run `./flow resource:publish` to publish new image resources.
