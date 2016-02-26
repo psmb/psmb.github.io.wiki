@@ -27,4 +27,3 @@ If you have Windows or Mac machine and don't want to install Linux on it, you ca
 2. Run `git clone https://github.com/psmb/SfiDistr.git` (or other project's url)
 3. Run `composer install` 
 4. Update `Configuraion/Settings.yaml` with relevant configuration.
-5. See step (7) of the previous method.
