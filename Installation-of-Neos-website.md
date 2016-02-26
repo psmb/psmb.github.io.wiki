@@ -15,7 +15,7 @@ If you have Windows or Mac machine and don't want to install Linux on it, you ca
 4. Ask repository maintainer to give you access to the website backup data on Google Drive. Download all of the files from Google Drive. Extract the downloaded zip archive into `~/docker/project-name`. 
 5. Currently there's a very nasty bug by Google: it appends file extension to all files! Run `find . -depth -type f -exec sh -c 'mv "$1" "${1%.*}"' _ {} \;` from within the folder where you unpacked the downloaded files. It should strip all of `.txt` and `.jpg` file extensions.
 6. For local development:
-  * Define custom local port for web container to run on. E.g. `- 8888:80` to run on port 8888. This port needs to be different for every local project.
+  * Adjust local port for web container to run on. E.g. `- 8080:80` to run on port 8080. This port needs to be different for every local project.
   * You may also want to adjust ssh container's port number.
 7. To be able to login to your ssh docker container you need to follow this guide, at least, up to step 4: https://help.github.com/articles/generating-ssh-keys/
 8. Run `sudo docker-compose up -d` from the same directory and wait some minutes before all needed docker images are downloaded and started (about 10 min on a good connection).
