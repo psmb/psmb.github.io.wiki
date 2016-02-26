@@ -15,12 +15,11 @@ If you have Windows or Mac machine and don't want to install Linux on it, you ca
 4. Ask repository maintainer to give you access to the website backup data on Google Drive. Download all of the files from Google Drive. Extract the downloaded zip archive into `~/docker/project-name`. 
 5. Currently there's a very nasty bug by Google: it appends file extension to all files! Run `find . -depth -type f -exec sh -c 'mv "$1" "${1%.*}"' _ {} \;` from within the folder where you unpacked the downloaded files. It should strip all of `.txt` and `.jpg` file extensions.
 6. For local development:
-  * Add local domain name (e.g. `sfi.loc` instead of `sfi.ru`) to `/etc/hosts` and point it to `127.0.0.1`
   * Define custom local port for web container to run on. E.g. `- 8888:80` to run on port 8888. This port needs to be different for every local project.
   * You may also want to adjust ssh container's port number.
 7. To be able to login to your ssh docker container you need to follow this guide, at least, up to step 4: https://help.github.com/articles/generating-ssh-keys/
 8. Run `sudo docker-compose up -d` from the same directory and wait some minutes before all needed docker images are downloaded and started (about 10 min on a good connection).
-9. To run Flow commands, ssh into the container with `ssh -p1122 www@localhost` (replace `1122` with ssh container's port defined in docker-compose.yml). Otherwise, go to `http://dev.yourlocaldoma.loc:8080` (replace `8080` with container's port number defined in docker-compose.yml).
+9. To run Flow commands, ssh into the container with `ssh -p1122 www@localhost` (replace `1122` with ssh container's port defined in docker-compose.yml). Otherwise, go to `http://localhost:8080` (replace `8080` with web container's port number defined in docker-compose.yml).
 
 ### Install manually with Composer
 
