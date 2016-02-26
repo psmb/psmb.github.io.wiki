@@ -20,7 +20,7 @@ If you have Windows or Mac machine and don't want to install Linux on it, you ca
   * You may also want to adjust ssh container's port number.
 7. To be able to login to your ssh docker container you need to follow this guide, at least, up to step 4: https://help.github.com/articles/generating-ssh-keys/
 8. Run `sudo docker-compose up -d` from the same directory and wait some minutes before all needed docker images are downloaded and started (about 10 min on a good connection).
-9. To run Flow commands, ssh into the container with `ssh -p1122 www@localhost` (replace 1122 with ssh container's port defined in docker-compose.yml). Otherwise, go to `http://dev.yourlocaldoma.loc`.
+9. To run Flow commands, ssh into the container with `ssh -p1122 www@localhost` (replace `1122` with ssh container's port defined in docker-compose.yml). Otherwise, go to `http://dev.yourlocaldoma.loc:8080` (replace `8080` with container's port number defined in docker-compose.yml).
 
 ### Install manually with Composer
 
