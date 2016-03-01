@@ -13,7 +13,7 @@ redis:
 db:
   image: million12/mariadb:latest
   expose:
-    - 3306
+    - '3306'
   volumes_from:
     - dbdata
   environment:
@@ -25,7 +25,7 @@ webdata:
   command: echo webdata
   volumes:
     - /data
-    - Persistent:/data/www/shared/Data/Persistent
+    - ./Persistent:/data/www/shared/Data/Persistent
 
 web:
   image: dimaip/neos-bare:latest
