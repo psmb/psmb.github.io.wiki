@@ -42,7 +42,7 @@ web:
   restart: always
 
 ssh:
-  image: million12/php-app-ssh:php7
+  image: million12/php-app-ssh:php-70
   ports:
     - 'SSH_PORT_HERE:22'
   links:
