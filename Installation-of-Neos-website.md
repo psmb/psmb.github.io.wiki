@@ -6,9 +6,12 @@ If you have Windows or Mac machine and don't want to install Linux on it, you ca
 
 ## Install with Docker
 
-1. Install Docker [Docker-maintained Package Installation for Ubuntu](https://docs.docker.com/installation/ubuntulinux/#ubuntu-trusty-1404-lts-64-bit)
+1. Install Docker [Docker-maintained Package Installation for Ubuntu](https://docs.docker.com/engine/installation/linux/ubuntulinux/)
 2. Install docker-compose
- * Download the binary file to user folder (to avoid permission issues): `curl -L https://github.com/docker/compose/releases/download/1.1.0/docker-compose-`uname -s`-`uname -m` > ~/docker-compose`
+ * Download the binary file to user folder (to avoid permission issues): 
+```
+curl -L https://github.com/docker/compose/releases/download/1.7.1/docker-compose-`uname -s`-`uname -m` > /usr/local/bin/docker-compose
+```
  * Move to bin: `sudo mv ~/docker-compose /usr/local/bin/docker-compose`
  * Make executable: `sudo chmod +x /usr/local/bin/docker-compose`
 3. Create a directory where your project files will be. By convention `~/docker/project-name`
